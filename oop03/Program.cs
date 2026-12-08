@@ -29,10 +29,16 @@
             // */
             //#endregion
 
-            #region question3
-             /*
-              * stop inheritance
-              */
+            //#region question3
+            // /*
+            //  * stop inheritance
+            //  */
+            //#endregion
+
+            #region question4_th
+            /*
+             * stop override 
+             */
             #endregion
         }
     }
