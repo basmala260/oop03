@@ -35,9 +35,16 @@
             //  */
             //#endregion
 
-            #region question4_th
+            //#region question4_th
+            ///*
+            // * stop override 
+            // */
+            //#endregion
+
+            #region question5_th
             /*
-             * stop override 
+             * sealed method can be overrided 
+             * any class inherits it can't override it
              */
             #endregion
         }
