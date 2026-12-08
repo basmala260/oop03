@@ -18,15 +18,21 @@
             // * 
             // */
             //#endregion
-             
-            #region question2_th
-            /*static: method overloading,operator overloading,method hiding
-             *        complier(early)
-             *  dynamic:override
-             *          runtime(late)
-             * 
-             * 
-             */
+
+            //#region question2_th
+            ///*static: method overloading,operator overloading,method hiding
+            // *        complier(early)
+            // *  dynamic:override
+            // *          runtime(late)
+            // * 
+            // * 
+            // */
+            //#endregion
+
+            #region question3
+             /*
+              * stop inheritance
+              */
             #endregion
         }
     }
